@@ -10,5 +10,7 @@ module.exports = {
   revealed: [
     { n: 1, name: 'Fritz', file: 'f-934f536b83', faction: 'Storm',
       line: 'A marten who chews through cables for fun. Sparks follow him everywhere, and so does trouble.' },
+    { n: 2, name: 'Lullabone', file: 'f-541a7f7752', faction: 'Death',
+      line: 'A sweet skeleton granny with a music box. One little tune, and you\'re fast asleep.' },
   ],
 };
