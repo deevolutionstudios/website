@@ -564,15 +564,16 @@ const STREAM_CLIPS = [
 ];
 write('/stream/', layout({
   url: '/stream/', active: '/stream/', title: 'Conversations with Claude', image: '/assets/img/stream/designed-itself.jpg',
-  description: 'Conversations with Claude: our live Twitch show where Octo makes games and talks with an AI co-host. Clips, the orb and when to watch.',
-  body: `${pageHeader('Live on Twitch', 'Conversations<br>with Claude.', 'Octo, our studio founder, goes live with an AI co-host. We talk game design, build things on air, read chat and see where it goes.')}
+  description: 'Conversations with Claude: our live Twitch show where Octo and an AI co-host talk about AI, its pros and cons, and your questions. Clips, the orb and where to watch.',
+  body: `${pageHeader('Live on Twitch', 'Conversations<br>with Claude.', 'Octo, our studio founder, goes live with Claude as his co-host. We talk about AI, the good and the bad, push its limits and take your questions.')}
 <section class="stream-intro section-wrap"><div class="section-inner stream-grid">
   <div class="stream-orb fu"><video src="/assets/video/stream/orb.mp4" poster="/assets/img/stream/orb-poster.webp" autoplay muted loop playsinline aria-label="Claude's on-stream look: a murmuration of glowing particles"></video></div>
   <div class="fu">
     <span class="s-eyebrow">✦ The show</span>
-    <h2 class="s-title">A game studio with an AI co-host.</h2>
+    <h2 class="s-title">A real conversation with an AI.</h2>
     <div class="story-body">
-      <p>De-Evolution Studios is a small studio in Munich. On the stream, Octo works on our games with Claude, an AI, sitting right there on screen as a co-host. It hears the conversation, reads the chat and answers back.</p>
+      <p>No script. Octo and Claude, an AI, sit down and talk: what AI is, what it gets right and wrong, where it helps and where it worries people. Octo pushes it, tests its limits and argues back. Game design comes up too, since that's what we do at De-Evolution Studios in Munich.</p>
+      <p>Chat is part of the show. Claude hears the conversation, reads your questions and answers live.</p>
       <p>That glowing swarm is Claude. We asked it what it thinks it looks like, and it designed itself: a murmuration of thousands of little lights that moves when it talks.</p>
       <p>Come say hi in chat. Type <strong>!claude</strong> and your question, and the co-host answers live.</p>
     </div>
