@@ -48,7 +48,7 @@ function stampImages(html) {
 
 // ── LAYOUT ─────────────────────────────────────────────────────────────────────────────────────────────────────
 
-const NAV = [['/work/', 'Our Work'], ['/news/', 'News'], ['/services/', 'Services'], ['/about/', 'About'], ['/support/', 'Support']];
+const NAV = [['/work/', 'Our Work'], ['/news/', 'News'], ['/stream/', 'Stream'], ['/services/', 'Services'], ['/about/', 'About'], ['/support/', 'Support']];
 
 // Link previews use a 1200x630 JPG copy of the page's art (assets/img/og/, made from the WebP): WebP previews don't
 // show everywhere (LinkedIn, some chat apps).
@@ -552,6 +552,42 @@ write('/about/', layout({
   <div class="app-grid">${MOBILE.map(appCard).join('')}</div>
 </div></div></section>
 ${cta('Got a Game Idea?', "Let's play. Tell us what you've got — no matter how rough — and let's build something together.")}`,
+}));
+
+// ── THE STREAM: Conversations with Claude (Richard's Twitch show, Dec 2026) ─────────────────────────────────────
+// Clips: vertical mp4s in assets/video/stream/ with a poster in assets/img/stream/ (same name). Newest first.
+const TWITCH = 'https://www.twitch.tv/theoctoog';
+const STREAM_CLIPS = [
+  ['designed-itself', 'I asked Claude what it looks like. It designed itself.'],
+  ['defended-itself', 'I called my AI dumb and it defended itself.'],
+  ['close-the-chat', 'What happens to my AI when I close the chat?'],
+];
+write('/stream/', layout({
+  url: '/stream/', active: '/stream/', title: 'Conversations with Claude', image: '/assets/img/stream/designed-itself.jpg',
+  description: 'Conversations with Claude: our live Twitch show where Octo makes games and talks with an AI co-host. Clips, the orb and when to watch.',
+  body: `${pageHeader('Live on Twitch', 'Conversations<br>with Claude.', 'Octo, our studio founder, goes live with an AI co-host. We talk game design, build things on air, read chat and see where it goes.')}
+<section class="stream-intro section-wrap"><div class="section-inner stream-grid">
+  <div class="stream-orb fu"><video src="/assets/video/stream/orb.mp4" poster="/assets/img/stream/orb-poster.webp" autoplay muted loop playsinline aria-label="Claude's on-stream look: a murmuration of glowing particles"></video></div>
+  <div class="fu">
+    <span class="s-eyebrow">✦ The show</span>
+    <h2 class="s-title">A game studio with an AI co-host.</h2>
+    <div class="story-body">
+      <p>De-Evolution Studios is a small studio in Munich. On the stream, Octo works on our games with Claude, an AI, sitting right there on screen as a co-host. It hears the conversation, reads the chat and answers back.</p>
+      <p>That glowing swarm is Claude. We asked it what it thinks it looks like, and it designed itself: a murmuration of thousands of little lights that moves when it talks.</p>
+      <p>Come say hi in chat. Type <strong>!claude</strong> and your question, and the co-host answers live.</p>
+    </div>
+    <p class="stream-ctas"><a href="${TWITCH}" class="btn-solid" target="_blank" rel="noopener">Watch on Twitch</a> <a href="${DISCORD}" class="btn-outline" target="_blank" rel="noopener">Join our Discord</a></p>
+  </div>
+</div></section>
+<section class="band-bone"><div class="section-wrap"><div class="section-inner">
+  <div class="section-head fu"><h2 class="s-title">Clips</h2><a href="${TWITCH}/clips" class="btn-outline" target="_blank" rel="noopener">All clips on Twitch</a></div>
+  <div class="clip-grid">${STREAM_CLIPS.map(([f, t]) => `<figure class="clip fu"><video src="/assets/video/stream/${f}.mp4" poster="/assets/img/stream/${f}.jpg" controls playsinline preload="none"></video><figcaption>${esc(t)}</figcaption></figure>`).join('')}</div>
+  <p class="clip-more fu">More every week on <a href="https://www.youtube.com/channel/UCbZWVtqZuqr15MBmtHR6a6Q/shorts" target="_blank" rel="noopener">YouTube Shorts</a>, <a href="https://www.tiktok.com/@deevolutionstudios" target="_blank" rel="noopener">TikTok</a> and <a href="https://www.instagram.com/deevolutionstudios/" target="_blank" rel="noopener">Instagram</a>.</p>
+</div></div></section>
+<section class="section-wrap"><div class="section-inner">
+  <div class="section-head fu"><h2 class="s-title">What we make</h2><a href="/work/" class="btn-outline">See All Projects</a></div>
+  <div class="app-grid">${MOBILE.map(appCard).join('')}</div>
+</div></section>`,
 }));
 
 const SERVICES = [
