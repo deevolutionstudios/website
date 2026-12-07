@@ -12,5 +12,7 @@ module.exports = {
       line: 'A marten who chews through cables for fun. Sparks follow him everywhere, and so does trouble.' },
     { n: 2, name: 'Lullabone', file: 'f-541a7f7752', faction: 'Death',
       line: 'A sweet skeleton granny with a music box. One little tune, and you\'re fast asleep.' },
+    { n: 3, name: 'Quillbert', file: 'f-6b4cfb95cd', faction: 'Light',
+      line: 'A golden porcupine bouncer in a tuxedo two sizes too small. Hit him, and you\'ll feel it.' },
   ],
 };
