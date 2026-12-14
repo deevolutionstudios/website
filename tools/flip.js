@@ -14,5 +14,7 @@ module.exports = {
       line: 'A sweet skeleton granny with a music box. One little tune, and you\'re fast asleep.' },
     { n: 3, name: 'Quillbert', file: 'f-6b4cfb95cd', faction: 'Light',
       line: 'A golden porcupine bouncer in a tuxedo two sizes too small. Hit him, and you\'ll feel it.' },
+    { n: 4, name: 'Strikebone', file: 'f-5d576716a9', faction: 'Death',
+      line: 'A punk skeleton bowler. One ball, as many pins as he can knock down.' },
   ],
 };
