@@ -66,3 +66,8 @@ This repo:
   workflow `.github/workflows/yourcraft-sync.yml` builds YourCraftSync.exe from it and uploads it. Leave both alone
   unless working on Your Craft.
 
+
+## Note: shared download allowance (Dec 16, 2026)
+- Nothing in this project's code was changed; this is for information only.
+- The studio's hosted sites share a monthly download allowance, and December's is used up. Test on localhost, don't load live
+  sites over and over in a fresh automated browser, and keep single web files small (well under 40 MB).
