@@ -160,7 +160,7 @@ players.</p>`,
     ],
   },
   {
-    // Live on Google Play since Nov 23, 2026; the App Store version is in Apple's review. Policy: Mergy repo web/privacy.html.
+    // Live on Google Play since Nov 23, 2026 and on the App Store since Dec 16, 2026 (approved 01:36). Policy: Mergy repo web/privacy.html.
     // Text matches the game as of version 80 (Nov 2, 2026): the cozy redesign, Chill and Less Chill, Mergy the cat.
     slug: 'mergy',
     name: 'Mergy',
@@ -168,11 +168,11 @@ players.</p>`,
     type: 'Mobile game · Merge',
     tagline: 'You barely have energy to play games. Why play a game that needs energy? Drag. Merge. Relax with Mergy the cat.',
     promoTagline: 'Why play a game that needs energy? Drag. Merge. Relax.',
-    short: 'You barely have energy to play games. Why play a game that needs energy? No energy, no timers, no game over: just merge with Mergy the cat. On Android now, iPhone soon.',
-    appStore: { live: false },
+    short: 'You barely have energy to play games. Why play a game that needs energy? No energy, no timers, no game over: just merge with Mergy the cat.',
+    appStore: { id: '6829302414', live: true },
     play: { id: 'com.deevolutionstudios.mergy', live: true },
     shots: ['01-chill', '02-less-chill', '03-story', '04-christmas', '05-halloween', '06-ranks'], // the store screenshots of Nov 18 (version 1.0)
-    info: [['Platforms', 'Android, iPhone soon'], ['Genre', 'Merge / Relaxing'], ['Modes', 'Chill and Less Chill'], ['Price', 'Free, with optional packs and Remove ads'], ['Account', 'Optional (Google or Apple), for the Cozy Hall of Fame']],
+    info: [['Platforms', 'iPhone, iPad and Android'], ['Genre', 'Merge / Relaxing'], ['Modes', 'Chill and Less Chill'], ['Price', 'Free, with optional packs and Remove ads'], ['Account', 'Optional (Google or Apple), for the Cozy Hall of Fame']],
     about: `
 <p><strong>You barely have energy to play games. Why play a game that needs energy?</strong> Mergy is a tiny, cozy merge game with no energy bars, no timers and no game over, so you can play forever. Curl up in a lamp-lit room with snow falling past the
 window, while Mergy the cat dozes on top of the board.</p>
@@ -194,7 +194,7 @@ window, while Mergy the cat dozes on top of the board.</p>
   <li>Optional packs: the Halloween Pack and the Christmas Pack each bring 36 seasonal items and their own room</li>
   <li>Remove ads: one small purchase and the ad is gone for good</li>
 </ul>
-<p>Mergy is out now on Google Play. The iPhone version is coming soon.</p>`,
+<p>Mergy is out now on the App Store and Google Play.</p>`,
     privacy: 'mergy-privacy.html',
     deletion: {
       account: 'You only have an account if you signed in for the world high scores (with Google, or Apple on iPhone). Playing without signing in needs no account, and then we hold no data about you. Your De-Evolution account is shared with our other games that use the same sign-in, such as Candi\'s Swamp Hop.',

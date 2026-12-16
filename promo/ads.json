@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-16",
   "rules": {
     "share": 0.2,
     "fallback": true,
@@ -39,7 +39,7 @@
       "name": "Mergy",
       "playable": "https://deevolutionstudios.com/playables/mergy/index.html?v=895098519e",
       "page": "https://deevolutionstudios.com/mergy/",
-      "ios": null,
+      "ios": "https://apps.apple.com/app/id6829302414",
       "android": "https://play.google.com/store/apps/details?id=com.deevolutionstudios.mergy"
     }
   ]
