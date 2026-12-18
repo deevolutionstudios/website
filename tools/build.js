@@ -419,7 +419,7 @@ MOBILE.forEach(g => {
 <article class="doc"><div class="prose">
 ${policy(g.privacy)}
 </div>
-<div class="callout" style="margin-top:40px"><p><strong>Want your data deleted?</strong> See <a href="/${g.slug}/delete/">how to delete your ${esc(g.shortName || g.name)} account and data</a>.</p></div>
+${g.deletion ? `<div class="callout" style="margin-top:40px"><p><strong>Want your data deleted?</strong> See <a href="/${g.slug}/delete/">how to delete your ${esc(g.shortName || g.name)} account and data</a>.</p></div>` : ''}
 </article>`,
     }));
   }
@@ -879,7 +879,7 @@ write('/privacy/', layout({
 <article class="doc"><div class="prose">
 <h2>Our games</h2>
 <p>Each game has its own privacy policy, because each one uses different services:</p>
-<ul>${MOBILE.map(g => g.privacy ? `<li><a href="/${g.slug}/privacy/">${esc(g.name)} privacy policy</a> · <a href="/${g.slug}/delete/">delete your data</a></li>` : `<li>${esc(g.name)}: its policy will be published here before the apps launch.</li>`).join('')}</ul>
+<ul>${MOBILE.map(g => g.privacy ? `<li><a href="/${g.slug}/privacy/">${esc(g.name)} privacy policy</a>${g.deletion ? ` · <a href="/${g.slug}/delete/">delete your data</a>` : ''}</li>` : `<li>${esc(g.name)}: its policy will be published here before the apps launch.</li>`).join('')}</ul>
 
 <h2>This website</h2>
 <p class="meta">deevolutionstudios.com · Effective ${CF_ANALYTICS_TOKEN && CF_ANALYTICS_SINCE ? CF_ANALYTICS_SINCE : 'October 23, 2026'}</p>

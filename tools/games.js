@@ -255,6 +255,48 @@ the rule flips.</p>
     ],
   },
   {
+    // Dumpling Weather (Dec 18, 2026): the studio's weather app, iPhone and iPad first; version 1.0 is being prepared for
+    // Apple's review. Policy: Skyline repo public/privacy.html. No accounts, so no delete page. On launch day: set
+    // appStore.live to true and add 'dumpling' to PROMO in tools/build.js (More from us in every game).
+    slug: 'dumpling',
+    name: 'Dumpling Weather',
+    shortName: 'Dumpling',
+    type: 'Mobile app · Weather',
+    tagline: 'Weather with character. A friendly forecast you can read at a glance.',
+    promoTagline: 'Weather with character: a friendly little forecast, free, no ads.',
+    short: 'A weather app with a friendly face: plain words, rain radar, warnings and widgets. Free, no ads, no subscriptions. Coming to iPhone and iPad.',
+    appStore: { id: '6848617368', live: false },
+    play: { live: false },
+    comingSoon: true,
+    shots: ['01-meet', '02-plain-words', '03-radar', '04-night', '05-places', '06-holidays'],
+    info: [['Platforms', 'iPhone and iPad (coming soon)'], ['Category', 'Weather'], ['Price', 'Free, no ads, no subscriptions'], ['Extras', 'One optional one-time purchase: all character sets'], ['Account', 'None needed']],
+    about: `
+<p>Dumpling is weather with character. A friendly little sun, cloud or raindrop shows you what it is like outside, and
+one plain sentence tells you what the day will bring.</p>
+<h3>What's inside</h3>
+<ul>
+  <li>Now, the next hours and 16 days ahead, in words you can read at a glance</li>
+  <li>Rain radar you can play forward, with a full-screen map</li>
+  <li>Weather warnings, air quality and pollen, sun and moon</li>
+  <li>Your places side by side, and a screen you can put in your own order</li>
+  <li>Home Screen and Lock Screen widgets, and optional rain alerts</li>
+</ul>
+<h3>Free, and it stays that way</h3>
+<p>Every weather feature is free. There are no ads and no subscriptions, and that is a promise. If you would like to
+support us, there is one thing to buy, once: <strong>All characters, forever</strong>, which dresses the characters up
+for Halloween, Christmas and every holiday set we add later.</p>
+<p>Dumpling Weather is coming to iPhone and iPad.</p>`,
+    privacy: 'dumpling-privacy.html',
+    faq: [
+      ['When is Dumpling coming out?', 'The iPhone and iPad app is finished and on its way to the App Store. Follow our news page to hear when it’s out.'],
+      ['Is it really free?', 'Yes. Every weather feature is free, with no ads and no subscriptions. The only thing to buy is the optional one-time “All characters, forever”, which is cosmetic.'],
+      ['Do I need an account?', 'No. Dumpling has no accounts and never asks for your name or email address.'],
+      ['Do I have to share my location?', 'No. You can type a city or postcode instead. If you do allow it, your location is only used to show your weather.'],
+      ['I bought the characters. How do I get them on a new iPhone?', 'Open the Store in Dumpling (the bag at the top) and tap <strong>Restore purchases</strong>, signed in with the same Apple Account.'],
+      ['Where does the weather come from?', 'Forecasts from Open-Meteo, warnings from Germany’s weather service (DWD) through Bright Sky, radar from LibreWXR and DWD, and the map from Esri. They are credited in Settings in the app.'],
+    ],
+  },
+  {
     // Coming soon (Oct 29, 2026). No privacy policy yet: write one from the creature-keepers code before the apps ship.
     slug: 'glimmlings',
     name: 'Glimmlings',
@@ -293,6 +335,7 @@ const PROJECTS = [
   { slug: 'candi', name: "Candi's Swamp Hop", type: 'mobile', label: 'Mobile Game', kind: 'Mobile Game', img: 'candi/cover', tag: 'Play Like a Girl. Hop through a dangerous swamp full of skulls, slime, and surprises.' },
   { slug: 'elementra-card-game', name: 'Elementra', type: 'card', label: 'Card Game', kind: 'Card Game · Dragon Academy', img: 'elementra-card-game/cover', tag: 'Dragon Academy. All you need is 2 cards to win — but getting there is everything.' },
   { slug: 'mergy', name: 'Mergy', type: 'mobile', label: 'Mobile Game', kind: 'Mobile Game · Merge', img: 'mergy/cover', tag: 'You barely have energy to play games. Why play a game that needs energy? A cozy merge game with Mergy the cat.' },
+  { slug: 'dumpling', name: 'Dumpling Weather', type: 'mobile', label: 'Mobile App', kind: 'Mobile App · Weather', img: 'dumpling/cover', tag: 'Weather with character. A friendly forecast you can read at a glance.' },
   { slug: 'glimmlings', name: 'Glimmlings', type: 'mobile', label: 'Mobile Game', kind: 'Mobile Game · Coming soon', img: 'glimmlings/cover', tag: 'Merge, guess and catch. A cozy creature-keeping adventure at Grandma’s.' },
   { slug: 'gravefall', name: 'Grave Fall', type: 'mobile', label: 'Mobile Game', kind: 'Mobile Game', img: 'gravefall/cover', tag: "A Skully & Bony Rabbit Adventure. Cuteness is coming — and it's falling fast." },
   { slug: 'wraps', name: 'Wraps & Isis', type: 'mobile', label: 'Mobile Game', kind: 'Mobile Game · Character Design', img: 'wraps/cover', tag: 'Escape from Giza. A wild cast of mummies, pharaohs, and cats — and one golden box.' },

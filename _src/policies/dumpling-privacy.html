@@ -1,0 +1,115 @@
+<!-- Copied from Development/Skyline/public/privacy.html by tools/sync-policies.js. Edit it there, not here. -->
+<p class="sub">Dumpling Weather · De-Evolution Studios · Last updated December 18, 2026</p>
+
+<div class="lead">
+<p>This policy explains what information Dumpling Weather ("Dumpling", "the app") uses, why, and what you can do about it.
+Dumpling is made by De-Evolution Studios ("we", "us"). The short version:</p>
+<ul>
+<li>There are no accounts. We never ask for your name or email address.</li>
+<li>There are no ads, and we don't sell your information.</li>
+<li>Your location is used to show your weather. We don't keep a history of where you have been.</li>
+<li>Usage statistics are off unless you say yes.</li>
+</ul>
+</div>
+
+<h2>Your location and your places</h2>
+<p>Dumpling needs a place to show weather for. You can type a city or postcode, or tap "Use my current location". Your
+device asks for your permission first, and the app works without it.</p>
+<p>The place you choose, your saved places, your units and your screen layout are kept on your device, not on our servers.</p>
+<p>To get the weather, the app sends the coordinates of the place you are looking at (not your name or any account) to the
+services that provide the data:</p>
+<ul>
+<li><b>Open-Meteo</b>: forecast, air quality and pollen, and the city search.</li>
+<li><b>Bright Sky</b> (data of the German weather service, DWD): weather warnings.</li>
+<li><b>LibreWXR</b> and <b>DWD</b>: the rain radar pictures for the part of the map you look at.</li>
+<li><b>Esri</b>: the map under the radar.</li>
+<li><b>BigDataCloud</b>: turns your current coordinates into a place name, only when you use your current location.</li>
+</ul>
+<p>Like any internet service, these providers see the IP address the request comes from. The website
+itself is hosted by <b>Render</b>, which sees the IP address of visitors like any web host. The
+app and the website also load their typeface from Google Fonts and their map software from Cloudflare (cdnjs).</p>
+
+<h2>More from us</h2>
+<p>Settings shows a short list of our other apps and games. The app loads that list and its pictures from our own website,
+deevolutionstudios.com, hosted by <b>Hostinger</b>, which sees the IP address of the request like any web host. Nothing
+about you is sent with it. There are no ads in Dumpling.</p>
+
+<h2>Widgets</h2>
+<p>The widgets and Lock Screen widgets show the weather for the place chosen in the app. They fetch it from Open-Meteo, and
+warnings from Bright Sky, the same way the app does. That place is shared between the app and its widgets on your device only.</p>
+
+<h2>Rain alerts (only if you turn them on)</h2>
+<p>If you turn on rain alerts, we need to know where to watch the weather and where to send the notification. Our alert
+server, hosted by <b>Supabase</b>, stores:</p>
+<ul>
+<li>the notification address of your device (a push token from Apple, or your browser's push address),</li>
+<li>the coordinates and name of the place the alerts are for,</li>
+<li>your units, and when the last alert was sent.</li>
+</ul>
+<p>We use this only to send you the alerts, through Apple's or your browser's notification service. When you turn rain
+alerts off, this entry is deleted. It is also deleted automatically when the address stops working, for example after you
+delete the app.</p>
+
+<h2>Statistics (the iPhone app, only if you agree)</h2>
+<p>The first time you use the app, it asks whether you want to help improve Dumpling by sharing statistics. Only if you say
+yes, the app sends them to <b>Google Analytics for Firebase</b>: which screens you open, when the store is opened, whether
+a purchase or a restore worked, which character set you picked, which settings you change and whether you tap one of our other games, together with the app
+version, device type, country and language, and an app instance ID that Firebase creates.</p>
+<p>These statistics don't include your location, your saved places or your name. We don't collect your device's
+advertising ID, and the statistics are never used for ads or to follow you across other apps. You can change your answer
+any time in Settings → Share statistics. The website sends no statistics.</p>
+
+<h2>Crash reports (the iPhone app)</h2>
+<p>If the app crashes or runs into an error, <b>Firebase Crashlytics</b> sends us a report: what went wrong in the app's
+code, the device type and system version, the app version, and an anonymous ID for the installation. We use these only to
+fix problems. They don't include your location or your places.</p>
+
+<h2>Purchases</h2>
+<p>Dumpling is free. The only thing for sale is "All characters, forever", a one-time purchase. There are no
+subscriptions. The payment is handled by Apple. We never receive your name, your card or your bank details; the app only
+learns from Apple whether the purchase was made, so it can unlock the characters and restore them on your other devices.</p>
+
+<h2>Children</h2>
+<p>Dumpling doesn't have accounts, chat or ads, and it doesn't knowingly collect personal information from children. The
+statistics described above are off unless someone agrees to them in the app.</p>
+
+<h2>Who we share it with</h2>
+<p>We don't sell or rent your information. The services named above receive only what is described there, and only so
+the app can work:</p>
+<ul>
+<li><b>Open-Meteo, Bright Sky, DWD, LibreWXR, Esri, BigDataCloud</b>: weather, warnings, radar, map and place names.</li>
+<li><b>Render</b> and <b>Hostinger</b>: host the websites.</li>
+<li><b>Supabase</b>: hosts the rain alert server.</li>
+<li><b>Apple</b>: notifications and purchases.</li>
+<li><b>Google (Firebase)</b>: statistics, if you agreed, and crash reports from the iPhone app.</li>
+</ul>
+<p>We may also share information if the law requires it.</p>
+
+<h2>How long we keep it</h2>
+<ul>
+<li>Places, units and layout stay on your device until you remove them or delete the app.</li>
+<li>Rain alert entries are kept until you turn the alerts off or the notification address stops working.</li>
+<li>Statistics are kept by Google Analytics for up to 14 months, crash reports by Firebase Crashlytics for 90 days.</li>
+</ul>
+
+<h2>Your choices</h2>
+<ul>
+<li>Use Dumpling without location access by typing a place instead.</li>
+<li>Turn location access on or off in your device's settings.</li>
+<li>Turn rain alerts on or off in Settings in the app.</li>
+<li>Turn statistics on or off in Settings → Share statistics.</li>
+<li>Ask us what we hold about you, or to delete it, by contacting us.</li>
+</ul>
+<p>Depending on where you live (for example in the European Union, the United Kingdom or California), you may have
+further rights over your information, such as the right to object or to complain to a data protection authority. Contact
+us and we will help.</p>
+
+<h2>Security</h2>
+<p>Information is sent over encrypted connections. No system is perfectly secure, but we keep what we hold to the
+minimum described here.</p>
+
+<h2>Changes</h2>
+<p>If we change this policy, we will update the date at the top, and tell you in the app if the change is important.</p>
+
+<h2>Contact</h2>
+<p>De-Evolution Studios · <a href="mailto:contact@deevolutionstudios.com">contact@deevolutionstudios.com</a></p>

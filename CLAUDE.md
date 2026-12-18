@@ -40,6 +40,14 @@ This repo:
   Nov 5, the contact form still uses Formspree). Both use MailerLite's confirm email. Email designs: _src/email/ (template.html is the studio
   template; images in assets/email/, PNG/JPG only). Privacy notice has #news and #testers sections for these.
 - deevolutionstudios.com is verified in Google Search Console (DNS TXT record at Hostinger, Nov 3).
+- **Dumpling Weather** (Dec 18, from the Skyline project's session, Richard's call: "how my other apps do it"): the studio's weather
+  app has its page `/dumpling/`, policy `/dumpling/privacy/` (synced from Skyline `public/privacy.html`) and `/support/#dumpling`;
+  pictures in assets/img/dumpling/ (from Skyline's design/store). No accounts, so no delete page: build.js now links a
+  delete page only for games with `deletion`. It is `comingSoon` with `appStore.live: false` and **not in `PROMO` yet**:
+  on approval day set `live: true` and add `'dumpling'` to `PROMO`, so every game's More from us shows it. It has no
+  playable or video ad yet. Dumpling itself shows the More from us card in Settings and never shows ads.
+  That day's sync also wanted to change the Candi, Elementra-terms and Mergy policy copies from the game repos on this
+  PC; they were left as they were (not reviewed).
 - **House ads: our own playable ads** (Nov 5, Richard's call: shown in our games when they ask for an ad). Sources in
   `_src/playables/<game>/` (index.html + assets/, art made by prep-assets.py from the game repos); `node
   tools/build-playables.js` inlines everything into one file per game in `playables/<game>/` (index.html for our games,

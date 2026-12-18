@@ -15,6 +15,7 @@ const SOURCES = [
   { out: 'elementra-terms.html', from: 'Development/Elementra/public/terms.html' },
   { out: 'colorwise-privacy.html', from: 'Development/ColorRun/web/privacy.html' },
   { out: 'mergy-privacy.html', from: 'Development/Mergy/web/privacy.html' },
+  { out: 'dumpling-privacy.html', from: 'Development/Skyline/public/privacy.html' },
 ];
 // Links inside the policies that point at the game's own site, rewritten to the studio-site pages.
 const LINKS = [
