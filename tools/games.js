@@ -255,21 +255,19 @@ the rule flips.</p>
     ],
   },
   {
-    // Dumpling Weather (Dec 18, 2026): the studio's weather app, iPhone and iPad first; version 1.0 is being prepared for
-    // Apple's review. Policy: Skyline repo public/privacy.html. No accounts, so no delete page. On launch day: set
-    // appStore.live to true and add 'dumpling' to PROMO in tools/build.js (More from us in every game).
+    // Dumpling Weather: the studio's weather app, iPhone and iPad. Live on the App Store since Dec 2026 (version 1.0).
+    // Policy: Skyline repo public/privacy.html. No accounts, so no delete page. In PROMO in tools/build.js.
     slug: 'dumpling',
     name: 'Dumpling Weather',
     shortName: 'Dumpling',
     type: 'Mobile app · Weather',
     tagline: 'Weather with character. A friendly forecast you can read at a glance.',
     promoTagline: 'Weather with character: a friendly little forecast, free, no ads.',
-    short: 'A weather app with a friendly face: plain words, rain radar, warnings and widgets. Free, no ads, no subscriptions. Coming to iPhone and iPad.',
-    appStore: { id: '6848617368', live: false },
+    short: 'A weather app with a friendly face: plain words, rain radar, warnings and widgets. Free, no ads, no subscriptions. On iPhone and iPad.',
+    appStore: { id: '6848617368', live: true },
     play: { live: false },
-    comingSoon: true,
     shots: ['01-meet', '02-plain-words', '03-radar', '04-night', '05-places', '06-holidays'],
-    info: [['Platforms', 'iPhone and iPad (coming soon)'], ['Category', 'Weather'], ['Price', 'Free, no ads, no subscriptions'], ['Extras', 'One optional one-time purchase: all character sets'], ['Account', 'None needed']],
+    info: [['Platforms', 'iPhone and iPad'], ['Category', 'Weather'], ['Price', 'Free, no ads, no subscriptions'], ['Extras', 'One optional one-time purchase: all character sets'], ['Account', 'None needed']],
     about: `
 <p>Dumpling is weather with character. A friendly little sun, cloud or raindrop shows you what it is like outside, and
 one plain sentence tells you what the day will bring.</p>
@@ -288,7 +286,7 @@ for Halloween, Christmas and every holiday set we add later.</p>
 <p>Dumpling Weather is coming to iPhone and iPad.</p>`,
     privacy: 'dumpling-privacy.html',
     faq: [
-      ['When is Dumpling coming out?', 'The iPhone and iPad app is finished and on its way to the App Store. Follow our news page to hear when it’s out.'],
+      ['Where can I get Dumpling?', 'Dumpling is free on the App Store for iPhone and iPad.'],
       ['Is it really free?', 'Yes. Every weather feature is free, with no ads and no subscriptions. The only thing to buy is the optional one-time “All characters, forever”, which is cosmetic.'],
       ['Do I need an account?', 'No. Dumpling has no accounts and never asks for your name or email address.'],
       ['Do I have to share my location?', 'No. You can type a city or postcode instead. If you do allow it, your location is only used to show your weather.'],

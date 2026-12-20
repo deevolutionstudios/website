@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "games": [
     {
       "id": "elementra",
@@ -19,6 +19,15 @@
       "page": "https://deevolutionstudios.com/mergy/",
       "ios": "https://apps.apple.com/app/id6829302414",
       "android": "https://play.google.com/store/apps/details?id=com.deevolutionstudios.mergy"
+    },
+    {
+      "id": "dumpling",
+      "name": "Dumpling",
+      "tagline": "Weather with character: a friendly little forecast, free, no ads.",
+      "icon": "https://deevolutionstudios.com/assets/img/dumpling/icon.webp",
+      "page": "https://deevolutionstudios.com/dumpling/",
+      "ios": "https://apps.apple.com/app/id6848617368",
+      "android": null
     },
     {
       "id": "d2048",
