@@ -220,6 +220,7 @@ function appCard(g) {
 }
 
 // Project Flip, the secret game (tools/flip.js, /flip/): its own card on the home page, where Colorwise was (Richard, Nov 23).
+// Dumpling Weather comes right before it, on the home page and Our Work (Richard, Dec 21).
 function flipCard() {
   return `<article class="app-card fu">
   <a class="app-visual" href="/flip/" tabindex="-1" aria-hidden="true"><img src="/assets/img/flip/feature.webp" alt="Project Flip" width="1024" height="500" loading="lazy"></a>
@@ -270,7 +271,7 @@ write('/', layout({
       <div><span class="s-eyebrow">✦ Play Now</span><h2 class="s-title">Our Mobile<br>Games.</h2></div>
       <p class="section-sub">For iPhone, iPad and Android. Each game has its own support page and privacy policy, linked below.</p>
     </div>
-    <div class="app-grid">${MOBILE.map(g => (g.slug === 'colorwise' ? flipCard() + '\n' : '') + appCard(g)).join('\n')}</div>
+    <div class="app-grid">${MOBILE.filter(g => g.slug !== 'dumpling').map(g => (g.slug === 'colorwise' ? MOBILE.filter(d => d.slug === 'dumpling').map(appCard).join('\n') + '\n' + flipCard() + '\n' : '') + appCard(g)).join('\n')}</div>
   </div>
 </section>
 
@@ -334,10 +335,11 @@ write('/work/', layout({
       <button class="filter-btn" data-filter="client" aria-pressed="false">Client Work</button>
     </div>
     <div class="port-grid">
+      ${PROJECTS.filter(p => p.slug === 'dumpling').map(p => projectCard(p)).join('\n')}
       ${projectCard({ slug: 'flip', name: 'Project Flip', type: 'mobile', label: 'Mobile Game', kind: 'Mobile Game · Top secret', img: 'flip/cover', tag: 'A new game we can\u2019t talk about yet. One Champion steps out of the shadows every Monday.' })}
-      ${PROJECTS.slice(0, 4).map(p => projectCard(p)).join('\n')}
+      ${PROJECTS.filter(p => p.slug !== 'dumpling').slice(0, 4).map(p => projectCard(p)).join('\n')}
       ${projectCard({ slug: 'colorwise', name: 'Colorwise', type: 'mobile', label: 'Mobile Game', kind: 'Mobile Game · Coming soon', img: 'colorwise/icon', tag: 'Word or hue? Beat the beat. A neon rhythm game of colors that lie.' })}
-      ${PROJECTS.slice(4).map(p => projectCard(p)).join('\n')}
+      ${PROJECTS.filter(p => p.slug !== 'dumpling').slice(4).map(p => projectCard(p)).join('\n')}
     </div>
   </div>
 </section>
