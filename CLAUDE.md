@@ -48,6 +48,11 @@ This repo:
   playable or video ad yet. Dumpling itself shows the More from us card in Settings and never shows ads.
   That day's sync also wanted to change the Candi, Elementra-terms and Mergy policy copies from the game repos on this
   PC; they were left as they were (not reviewed).
+- **iPhone Duo** (Dec 21, Richard): games updated for the Duo (D2048 2.2, Elementra 1.0.2, Mergy 1.1, Dumpling 1.0) have a
+  `duo: { text, shots }` entry in tools/games.js, shown as "Made for iPhone Duo" under the screenshots (projectPage in
+  build.js; pictures `assets/img/<game>/duo-*.webp` and `-full.webp`, from each game's Duo store art on Richard's PC), and
+  "iPhone Duo" in their Platforms line. The home page, About and Services say we build for phones, tablets and foldables.
+  A new Duo game: add its `duo` entry and pictures the same way.
 - **House ads: our own playable ads** (Nov 5, Richard's call: shown in our games when they ask for an ad). Sources in
   `_src/playables/<game>/` (index.html + assets/, art made by prep-assets.py from the game repos); `node
   tools/build-playables.js` inlines everything into one file per game in `playables/<game>/` (index.html for our games,
