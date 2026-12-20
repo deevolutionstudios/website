@@ -68,7 +68,8 @@ swamp!</p>
     appStore: { id: '1354589124', live: true },
     play: { id: 'com.deevolutionstudios.d2048', live: true },
     shots: ['01-title', '02-adventure', '03-boss', '04-map', '05-menu', '06-guide', '07-profile'],
-    info: [['Platforms', 'iPhone, iPad, Android'], ['Genre', 'Puzzle / RPG'], ['Age', '9+'], ['Price', 'Free, with optional packs'], ['Account', 'None needed']],
+    duo: { text: 'D2048 is made for the iPhone Duo. Open it and the whole dungeon fills the big screen: the board, your heroes and every boss at full size. Folded, everything sits centred on the outside screen with your buttons right under the board, so one thumb does it all.', shots: ['duo-01-open-title', 'duo-02-open-boss', 'duo-03-open-map', 'duo-04-folded-adventure'] }, // iPhone Duo section on the game page (Dec 21)
+    info: [['Platforms', 'iPhone, iPad, iPhone Duo, Android'], ['Genre', 'Puzzle / RPG'], ['Age', '9+'], ['Price', 'Free, with optional packs'], ['Account', 'None needed']],
     about: `
 <p>Swipe to slide the board and merge matching treasure: copper coins into silver, silver into gold, gold into gems and
 treasure chests. Every merge earns gold. But you're not alone down here. Skeletons and orcs appear without warning,
@@ -119,7 +120,8 @@ on is a boss fight: a skeleton, the Orc War Chief, the Lich, the Wizard and fina
     appStore: { id: '6826172343', live: true },
     play: { id: 'com.deevolutionstudios.elementra', live: true },
     shots: ['01-home', '03-table', '02-game', '04-collection'],
-    info: [['Platforms', 'iPhone, iPad, Android, web'], ['Genre', 'Card / Strategy'], ['Age', '9+ (accounts 13+)'], ['Price', 'Free, with optional purchases. No ads'], ['Players', '2–4 online, or vs the computer']],
+    duo: { text: 'Elementra is made for the iPhone Duo. Stand it half open and it turns into a little game table: the other players and the table on the upright half, your hand, your deck and every choice on the flat half, just like playing at a real table. Open it flat for the whole table on one big screen, or play folded on the outside screen.', shots: ['duo-01-half-open-table', 'duo-02-open-flat', 'duo-03-battle', 'duo-04-victory', 'duo-05-folded'] }, // iPhone Duo section on the game page (Dec 21)
+    info: [['Platforms', 'iPhone, iPad, iPhone Duo, Android, web'], ['Genre', 'Card / Strategy'], ['Age', '9+ (accounts 13+)'], ['Price', 'Free, with optional purchases. No ads'], ['Players', '2–4 online, or vs the computer']],
     about: `
 <p>Welcome, new recruit. Your training begins at the Elementra: Dragon Academy, where Riders and Dragons learn to
 fight as one.</p>
@@ -172,7 +174,8 @@ players.</p>`,
     appStore: { id: '6829302414', live: true },
     play: { id: 'com.deevolutionstudios.mergy', live: true },
     shots: ['01-chill', '02-less-chill', '03-story', '04-christmas', '05-halloween', '06-ranks'], // the store screenshots of Nov 18 (version 1.0)
-    info: [['Platforms', 'iPhone, iPad and Android'], ['Genre', 'Merge / Relaxing'], ['Modes', 'Chill and Less Chill'], ['Price', 'Free, with optional packs and Remove ads'], ['Account', 'Optional (Google or Apple), for the Cozy Hall of Fame']],
+    duo: { text: 'Mergy is made for the iPhone Duo. Open it and the cozy room and the board spread across the big screen; folded, Mergy fits the outside screen just as snugly. Merge on whichever screen you like.', shots: ['duo-01-folded-and-open', 'duo-02-chill', 'duo-03-less-chill', 'duo-04-christmas'] }, // iPhone Duo section on the game page (Dec 21)
+    info: [['Platforms', 'iPhone, iPad, iPhone Duo and Android'], ['Genre', 'Merge / Relaxing'], ['Modes', 'Chill and Less Chill'], ['Price', 'Free, with optional packs and Remove ads'], ['Account', 'Optional (Google or Apple), for the Cozy Hall of Fame']],
     about: `
 <p><strong>You barely have energy to play games. Why play a game that needs energy?</strong> Mergy is a tiny, cozy merge game with no energy bars, no timers and no game over, so you can play forever. Curl up in a lamp-lit room with snow falling past the
 window, while Mergy the cat dozes on top of the board.</p>
@@ -263,11 +266,12 @@ the rule flips.</p>
     type: 'Mobile app · Weather',
     tagline: 'Weather with character. A friendly forecast you can read at a glance.',
     promoTagline: 'Weather with character: a friendly little forecast, free, no ads.',
-    short: 'A weather app with a friendly face: plain words, rain radar, warnings and widgets. Free, no ads, no subscriptions. On iPhone and iPad.',
+    short: 'A weather app with a friendly face: plain words, rain radar, warnings and widgets. Free, no ads, no subscriptions. On iPhone, iPad and iPhone Duo.',
     appStore: { id: '6848617368', live: true },
     play: { live: false },
     shots: ['01-meet', '02-plain-words', '03-radar', '04-night', '05-places', '06-holidays'],
-    info: [['Platforms', 'iPhone and iPad'], ['Category', 'Weather'], ['Price', 'Free, no ads, no subscriptions'], ['Extras', 'One optional one-time purchase: all character sets'], ['Account', 'None needed']],
+    duo: { text: 'Dumpling is made for the iPhone Duo. Folded, you get a quick look on the outside screen. Open, the whole day sits on one big screen. Turn it sideways and the character stands on one side with the forecast on the other, and the rain radar gets room to move.', shots: ['duo-01-three-ways', 'duo-02-folded', 'duo-03-open', 'duo-04-sideways', 'duo-05-radar'] }, // iPhone Duo section on the game page (Dec 21)
+    info: [['Platforms', 'iPhone, iPad and iPhone Duo'], ['Category', 'Weather'], ['Price', 'Free, no ads, no subscriptions'], ['Extras', 'One optional one-time purchase: all character sets'], ['Account', 'None needed']],
     about: `
 <p>Dumpling is weather with character. A friendly little sun, cloud or raindrop shows you what it is like outside, and
 one plain sentence tells you what the day will bring.</p>
@@ -286,7 +290,7 @@ for Halloween, Christmas and every holiday set we add later.</p>
 <p>Dumpling Weather is coming to iPhone and iPad.</p>`,
     privacy: 'dumpling-privacy.html',
     faq: [
-      ['Where can I get Dumpling?', 'Dumpling is free on the App Store for iPhone and iPad.'],
+      ['Where can I get Dumpling?', 'Dumpling is free on the App Store for iPhone, iPad and iPhone Duo.'],
       ['Is it really free?', 'Yes. Every weather feature is free, with no ads and no subscriptions. The only thing to buy is the optional one-time “All characters, forever”, which is cosmetic.'],
       ['Do I need an account?', 'No. Dumpling has no accounts and never asks for your name or email address.'],
       ['Do I have to share my location?', 'No. You can type a city or postcode instead. If you do allow it, your location is only used to show your weather.'],

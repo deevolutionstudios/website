@@ -269,7 +269,7 @@ write('/', layout({
   <div class="section-inner">
     <div class="section-head fu">
       <div><span class="s-eyebrow">✦ Play Now</span><h2 class="s-title">Our Mobile<br>Games.</h2></div>
-      <p class="section-sub">For iPhone, iPad and Android. Each game has its own support page and privacy policy, linked below.</p>
+      <p class="section-sub">Built for phones, tablets and now foldables: iPhone, iPad, iPhone Duo and Android. Each game has its own support page and privacy policy, linked below.</p>
     </div>
     <div class="app-grid">${MOBILE.filter(g => g.slug !== 'dumpling').map(g => (g.slug === 'colorwise' ? MOBILE.filter(d => d.slug === 'dumpling').map(appCard).join('\n') + '\n' + flipCard() + '\n' : '') + appCard(g)).join('\n')}</div>
   </div>
@@ -363,10 +363,12 @@ function helpCard(g) {
 
 // One layout for every game on Our Work (the March 2026 project template): title on the left with the portrait
 // art on the right, then About the Game with its screenshots and art, and the game info beside it.
-function projectPage({ slug, name, crumbs, eyebrow, tagline, heroExtra = '', heroImg, heroWide, about, shots, aside }) {
+function projectPage({ slug, name, crumbs, eyebrow, tagline, heroExtra = '', heroImg, heroWide, about, shots, aside, duo }) {
   const shotAlt = s => `${name}: ${s.replace(/^\d+-/, '').replace(/^shot(\d)$/, 'screenshot $1').replace(/-/g, ' ')}`;
   const full = s => fs.existsSync(path.join(ROOT, 'assets/img', slug, s + '-full.webp')) ? ` data-full="/assets/img/${slug}/${s}-full.webp"` : '';
   const gallery = shots.length ? `<h3>Screenshots &amp; Art</h3><div class="shots wide">${shots.map(s => `<img src="/assets/img/${slug}/${s}.webp"${full(s)} alt="${esc(shotAlt(s))}" loading="lazy">`).join('')}</div>` : '';
+  // iPhone Duo (Dec 21, Richard): games updated for the foldable say so and show their Duo pictures.
+  const duoBlock = duo ? `<h3>Made for iPhone Duo</h3><p>${duo.text}</p><div class="shots wide duo">${duo.shots.map(s => `<img src="/assets/img/${slug}/${s}.webp"${full(s)} alt="${esc(name)} on iPhone Duo: ${esc(s.replace(/^duo-\d+-/, '').replace(/-/g, ' '))}" loading="lazy">`).join('')}</div>` : '';
   return `
 <header class="game-hero">
   <div class="game-hero-inner">
@@ -382,7 +384,7 @@ function projectPage({ slug, name, crumbs, eyebrow, tagline, heroExtra = '', her
 </header>
 <section class="section-wrap">
   <div class="section-inner game-main">
-    <div class="prose fu"><h2>About the Game</h2>${about}${gallery}</div>
+    <div class="prose fu"><h2>About the Game</h2>${about}${gallery}${duoBlock}</div>
     <aside>${aside}</aside>
   </div>
 </section>
@@ -409,7 +411,7 @@ MOBILE.forEach(g => {
     body: projectPage({
       slug: g.slug, name: g.name, crumbs: gameCrumbs(g), eyebrow: g.type, tagline: g.tagline, heroImg: 'cover',
       heroExtra: `${badges(g)}${g.storeNames ? `<p class="form-note" style="text-align:left">Listed as ${g.storeNames}.</p>` : ''}`,
-      about: g.about, shots: g.shots || [], aside: infoCard(g.info, true) + helpCard(g),
+      about: g.about, shots: g.shots || [], aside: infoCard(g.info, true) + helpCard(g), duo: g.duo,
     }),
   }));
 
@@ -524,7 +526,7 @@ write('/about/', layout({
       <p>At De-Evolution Studios, we live and breathe game design. We build worlds, characters, and stories that stay with you long after the game ends. Our team of designers, developers, storytellers, and artists share one focus — creating games that are easy to pick up but hard to put down.</p>
       <p>Every project starts with the core mechanics. We craft systems that feel intuitive while offering real depth. Whether it's a clever card combo, a unique puzzle twist, or a finely tuned game loop, we're obsessed with balance and gameplay that just feels right.</p>
       <p>We don't stop at our own projects. We help other creators and companies bring their ideas to life. Stuck on character design, world-building, story, or balance? We've got you.</p>
-      <p>Games are meant to be shared, explored, and enjoyed. That's why everything we create — from mobile apps to card games — is built to surprise, challenge, and entertain. We're here to make games fun again, for players and creators alike.</p>
+      <p>Games are meant to be shared, explored, and enjoyed. That's why everything we create — from mobile apps to card games — is built to surprise, challenge, and entertain. Our mobile games are built for phones, tablets and now foldables like the iPhone Duo, so they look their best on whatever you play on. We're here to make games fun again, for players and creators alike.</p>
     </div>
   </div>
   <div class="fu">
@@ -598,7 +600,7 @@ const SERVICES = [
     ["At De-Evolution Studios, we don't just build games — we create worlds players want to dive into. From the first concept sketch to the final polished release, we handle every part of the development process.",
      "Whether it's mobile, card, board, or digital, we focus on making games that are easy to pick up but hard to put down. We work closely through every stage — designing systems, programming, testing, and refining until the game feels just right.",
      'If you have an idea or just a rough concept, we can help turn it into a fully developed game ready to play.'],
-    ['Mobile game development (iOS &amp; Android)', 'Card &amp; board game design and production', 'Game systems, mechanics, and programming', 'Playtesting, balancing, and polish', 'Concept to launch — full production pipeline']],
+    ['Mobile game development for phones, tablets and foldables (iOS &amp; Android)', 'Card &amp; board game design and production', 'Game systems, mechanics, and programming', 'Playtesting, balancing, and polish', 'Concept to launch — full production pipeline']],
   ['story', '02', 'pill-b', '✍️ Story', 'Character &amp; Story Creation', 'Tell Us Your Story',
     ["Characters and story are what give games heart — and that's where we shine. We create unique characters players care about, with designs that stick and stories that pull them in.",
      "Whether it's a mischievous mummy, a heroic warrior, or a talking cat with attitude, we craft personalities that add depth and humor to every game. Our writers and artists work side by side to design worlds, write dialogue, and build lore that fits your vision.",
