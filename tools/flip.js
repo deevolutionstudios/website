@@ -16,5 +16,7 @@ module.exports = {
       line: 'A golden porcupine bouncer in a tuxedo two sizes too small. Hit him, and you\'ll feel it.' },
     { n: 4, name: 'Strikebone', file: 'f-5d576716a9', faction: 'Death',
       line: 'A punk skeleton bowler. One ball, as many pins as he can knock down.' },
+    { n: 5, name: 'Noshferatu', file: 'f-52994f04f0', faction: 'Death',
+      line: 'A vampire gourmand with a bib, a fork and a very big appetite.' },
   ],
 };
