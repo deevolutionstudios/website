@@ -18,5 +18,7 @@ module.exports = {
       line: 'A punk skeleton bowler. One ball, as many pins as he can knock down.' },
     { n: 5, name: 'Noshferatu', file: 'f-52994f04f0', faction: 'Death',
       line: 'A vampire gourmand with a bib, a fork and a very big appetite.' },
+    { n: 6, name: 'Brawlinda', file: 'f-eb7d69736a', faction: 'War',
+      line: 'Red mohawk, steel gloves, and already looking for the next one.' },
   ],
 };
