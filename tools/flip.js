@@ -8,17 +8,17 @@ module.exports = {
   total: 8,
   start: '2026-11-23', // the first Monday; fighter n is revealed on start + 7 * (n - 1) days, 09:00 Berlin
   revealed: [
-    { n: 1, name: 'Fritz', file: 'f-934f536b83', faction: 'Storm',
+    { n: 1, name: 'Fritz', file: 'f-934f536b83', faction: 'Blowhard',
       line: 'A marten who chews through cables for fun. Sparks follow him everywhere, and so does trouble.' },
-    { n: 2, name: 'Lullabone', file: 'f-541a7f7752', faction: 'Death',
+    { n: 2, name: 'Lullabone', file: 'f-541a7f7752', faction: 'Deadbeat',
       line: 'A sweet skeleton granny with a music box. One little tune, and you\'re fast asleep.' },
-    { n: 3, name: 'Quillbert', file: 'f-6b4cfb95cd', faction: 'Light',
+    { n: 3, name: 'Quillbert', file: 'f-6b4cfb95cd', faction: 'Lightweight',
       line: 'A golden porcupine bouncer in a tuxedo two sizes too small. Hit him, and you\'ll feel it.' },
-    { n: 4, name: 'Strikebone', file: 'f-5d576716a9', faction: 'Death',
+    { n: 4, name: 'Strikebone', file: 'f-5d576716a9', faction: 'Deadbeat',
       line: 'A punk skeleton bowler. One ball, as many pins as he can knock down.' },
-    { n: 5, name: 'Noshferatu', file: 'f-52994f04f0', faction: 'Death',
+    { n: 5, name: 'Noshferatu', file: 'f-52994f04f0', faction: 'Deadbeat',
       line: 'A vampire gourmand with a bib, a fork and a very big appetite.' },
-    { n: 6, name: 'Brawlinda', file: 'f-eb7d69736a', faction: 'War',
+    { n: 6, name: 'Brawlinda', file: 'f-eb7d69736a', faction: 'Knucklehead',
       line: 'Red mohawk, steel gloves, and already looking for the next one.' },
   ],
 };
