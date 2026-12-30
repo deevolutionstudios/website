@@ -52,17 +52,17 @@
   </div>
 </header>
 <article class="doc"><div class="prose">
-<p class="date">Effective October 31, 2026 (updated November 1, 2026: your Google account photo, and native ads)</p>
+<p class="date">Effective October 31, 2026 (updated November 3, 2026: orders on the board, and your Google photo on the board if you choose it; corrected December 31, 2026: statistics, crash reports and RevenueCat)</p>
 
 <p>Mergy is a game made by De-Evolution Studios ("we", "us"), based in Brooklyn, New York. This policy explains what information the game uses, why, and the choices you have. If you have a question, email <a href="mailto:contact@deevolutionstudios.com">contact@deevolutionstudios.com</a>.</p>
 
 <h2>The short version</h2>
 <ul>
-  <li>You don't need an account to play. Signing in is optional and only puts a display name and your merge total on the world high score board.</li>
-  <li>Your merges, board and settings are saved on your own device. If you sign in, your display name, chosen picture and merge totals are also kept on our high score server.</li>
+  <li>You don't need an account to play. Signing in is optional and only puts a display name, your picture, your merge total and your orders done on the world high score board.</li>
+  <li>Your merges, board and settings are saved on your own device. If you sign in, your display name, chosen picture, merge totals and orders done are also kept on our high score server.</li>
   <li>The app shows an ad at the bottom of the screen, provided by Google AdMob, which collects some device information to show and measure ads, as described below. You can remove ads with a one-time purchase.</li>
   <li>Purchases are handled by Google Play (or the App Store). We never see your payment details.</li>
-  <li>We don't use analytics or crash reporting.</li>
+  <li>The phone app sends usage statistics and crash reports through Google Firebase, so we can see how the game is played and fix problems. The website version doesn't.</li>
 </ul>
 
 <h2>Information saved on your device</h2>
@@ -72,9 +72,9 @@
 <p>You can sign in with your Google account (or, on iPhone and iPad, with Sign in with Apple) to put your name on Mergy's world high score board. This uses the De-Evolution Studios sign-in, the same account as our other games that offer it. If you sign in:</p>
 <ul>
   <li>Google or Apple tells us your account's email address and a unique account ID. With Sign in with Apple you can choose to hide your email; Apple then gives us a private relay address. We use these only to keep you signed in and to know which board entry is yours. We don't email you and don't show your email to anyone.</li>
-  <li>If you sign in with Google, Google also gives us the address of your account's profile photo, so the game can offer it as your picture. It is kept and shown only on your own device; it is never put on the high score board or stored on our server. Sign in with Apple gives no photo.</li>
-  <li>You choose a display name (3 to 16 letters, numbers or _). It is shown publicly on the board, with the profile picture you picked in the game (one of the game's items), your merge total for all time and for this week, and whether you are a Supporter.</li>
-  <li>While you're signed in, the game sends your merge total to our high score server every so often as you play.</li>
+  <li>If you sign in with Google, Google also gives us the address of your account's profile photo, so the game can offer it as your picture. If you choose it as your picture, its address is sent to our high score server and your photo is shown publicly on the board next to your name; if you choose one of the game's pictures instead, it isn't. Sign in with Apple gives no photo.</li>
+  <li>You choose a display name (3 to 16 letters, numbers or _). It is shown publicly on the board, with the picture you picked in the game (one of the game's pictures, or your Google photo if you chose it), your merge total and your orders done (in Less Chill) for all time and for this week, and whether you are a Supporter.</li>
+  <li>While you're signed in, the game sends your merge total and orders done to our high score server every so often as you play.</li>
 </ul>
 <p>Sign-in and the high score board are run for us by <a href="https://supabase.com/privacy">Supabase</a>, which stores this information on our behalf. Signing in with Google or Apple is also covered by their privacy policies. If you don't sign in, none of this is collected.</p>
 
@@ -96,18 +96,25 @@
 </ul>
 <p>The website version of Mergy shows no ads.</p>
 
+<h2 id="statistics">Statistics and crash reports (Google Firebase)</h2>
+<p>The phone app uses Google Analytics for Firebase and Firebase Crashlytics. Google processes this information for us:</p>
+<ul>
+  <li><strong>Statistics:</strong> how the game is used, such as when it is opened and for how long, new ranks, orders done, Settings tabs opened, taps on our other games, packs bought, ads that failed to load, and whether you come back on later days; with an app-instance ID, your device model, operating system, app version, language and approximate location (country or city).</li>
+  <li><strong>Crash reports:</strong> what went wrong in the game and where, with your device model, operating system, app version and an installation ID.</li>
+</ul>
+<p>We don't connect this to your name, email or high-score account. The game keeps the date you first played on your device to count return days. Google explains how it handles this in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+
 <h2>Purchases</h2>
-<p>Mergy offers optional one-time purchases: Remove ads and board packs, which change how the game looks. These are processed entirely by Google (Google Play) or Apple (App Store). The game receives confirmation that a purchase was made so it can unlock it, and asks the store which purchases your account owns when you tap Restore purchases, but we never receive your name, card number or other payment details. We don't use a separate purchase service.</p>
+<p>Mergy offers optional one-time purchases: Remove ads and board packs, which change how the game looks. These are processed entirely by Google (Google Play) or Apple (App Store). The game receives confirmation that a purchase was made so it can unlock it, and asks the store which purchases your account owns when you tap Restore purchases, but we never receive your name, card number or other payment details. We use <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to check purchases with the store and unlock them; it receives your purchase history for this game, a random user ID and basic device information.</p>
 
 <h2>What we don't do</h2>
 <ul>
   <li>We don't sell your personal information.</li>
-  <li>We don't run analytics, crash reporting or tracking of our own. Unless you sign in for the high scores, the game sends nothing to us.</li>
   <li>We don't ask for or collect your contacts, photos, camera, microphone or precise location.</li>
 </ul>
 
 <h2 id="delete">Deleting your data</h2>
-<p>If you never signed in, we hold no data about you. Your game progress lives only on your device: uninstalling Mergy deletes it.</p>
+<p>If you never signed in, we hold no name, email or account for you. Your game progress lives only on your device: uninstalling Mergy deletes it.</p>
 <p>If you signed in for the high scores, open Settings &gt; High scores in the game and tap <strong>Delete my high-score data</strong>: your display name, picture and totals are removed from the board and our server straight away. To delete your De-Evolution Studios sign-in account itself (it may also be used by our other games), email <a href="mailto:contact@deevolutionstudios.com?subject=Mergy%3A%20delete%20my%20account">contact@deevolutionstudios.com</a> from the address you signed in with, with the subject "Mergy: delete my account". We delete it and confirm by email within 30 days.</p>
 <p> Data held by Google for ads can be reset or deleted in your device's Google or Apple settings, as described above. Google Play and the App Store keep their own record of your purchases under their own privacy policies. If you have any question, email <a href="mailto:contact@deevolutionstudios.com?subject=Mergy%20privacy">contact@deevolutionstudios.com</a>.</p>
 
