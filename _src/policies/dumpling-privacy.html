@@ -1,5 +1,5 @@
 <!-- Copied from Development/Skyline/public/privacy.html by tools/sync-policies.js. Edit it there, not here. -->
-<p class="sub">Dumpling Weather · De-Evolution Studios · Last updated December 18, 2026</p>
+<p class="sub">Dumpling Weather · De-Evolution Studios · Last updated December 31, 2026</p>
 
 <div class="lead">
 <p>This policy explains what information Dumpling Weather ("Dumpling", "the app") uses, why, and what you can do about it.
@@ -42,15 +42,15 @@ warnings from Bright Sky, the same way the app does. That place is shared betwee
 <p>If you turn on rain alerts, we need to know where to watch the weather and where to send the notification. Our alert
 server, hosted by <b>Supabase</b>, stores:</p>
 <ul>
-<li>the notification address of your device (a push token from Apple, or your browser's push address),</li>
+<li>the notification address of your device (a push token from Apple or Google, or your browser's push address),</li>
 <li>the coordinates and name of the place the alerts are for,</li>
 <li>your units, and when the last alert was sent.</li>
 </ul>
-<p>We use this only to send you the alerts, through Apple's or your browser's notification service. When you turn rain
+<p>We use this only to send you the alerts, through Apple's, Google's (Firebase Cloud Messaging) or your browser's notification service. When you turn rain
 alerts off, this entry is deleted. It is also deleted automatically when the address stops working, for example after you
 delete the app.</p>
 
-<h2>Statistics (the iPhone app, only if you agree)</h2>
+<h2>Statistics (the iPhone and Android apps, only if you agree)</h2>
 <p>The first time you use the app, it asks whether you want to help improve Dumpling by sharing statistics. Only if you say
 yes, the app sends them to <b>Google Analytics for Firebase</b>: which screens you open, when the store is opened, whether
 a purchase or a restore worked, which character set you picked, which settings you change and whether you tap one of our other games, together with the app
@@ -59,15 +59,15 @@ version, device type, country and language, and an app instance ID that Firebase
 advertising ID, and the statistics are never used for ads or to follow you across other apps. You can change your answer
 any time in Settings → Share statistics. The website sends no statistics.</p>
 
-<h2>Crash reports (the iPhone app)</h2>
+<h2>Crash reports (the iPhone and Android apps)</h2>
 <p>If the app crashes or runs into an error, <b>Firebase Crashlytics</b> sends us a report: what went wrong in the app's
 code, the device type and system version, the app version, and an anonymous ID for the installation. We use these only to
 fix problems. They don't include your location or your places.</p>
 
 <h2>Purchases</h2>
 <p>Dumpling is free. The only thing for sale is "All characters, forever", a one-time purchase. There are no
-subscriptions. The payment is handled by Apple. We never receive your name, your card or your bank details; the app only
-learns from Apple whether the purchase was made, so it can unlock the characters and restore them on your other devices.</p>
+subscriptions. The payment is handled by Apple on iPhone and iPad, and by Google Play on Android. We never receive your name, your card or your bank details; the app only
+learns from Apple or Google Play whether the purchase was made, so it can unlock the characters and restore them on your other devices.</p>
 
 <h2>Children</h2>
 <p>Dumpling doesn't have accounts, chat or ads, and it doesn't knowingly collect personal information from children. The
@@ -80,8 +80,8 @@ the app can work:</p>
 <li><b>Open-Meteo, Bright Sky, DWD, LibreWXR, Esri, BigDataCloud</b>: weather, warnings, radar, map and place names.</li>
 <li><b>Render</b> and <b>Hostinger</b>: host the websites.</li>
 <li><b>Supabase</b>: hosts the rain alert server.</li>
-<li><b>Apple</b>: notifications and purchases.</li>
-<li><b>Google (Firebase)</b>: statistics, if you agreed, and crash reports from the iPhone app.</li>
+<li><b>Apple</b>: notifications and purchases on iPhone and iPad.</li>
+<li><b>Google</b>: purchases (Google Play) and notifications (Firebase Cloud Messaging) on Android; statistics, if you agreed, and crash reports (Firebase) from the iPhone and Android apps.</li>
 </ul>
 <p>We may also share information if the law requires it.</p>
 
