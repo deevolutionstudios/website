@@ -200,7 +200,7 @@ window, while Mergy the cat dozes on top of the board.</p>
 <p>Mergy is out now on the App Store and Google Play.</p>`,
     privacy: 'mergy-privacy.html',
     deletion: {
-      account: 'You only have an account if you signed in for the world high scores (with Google, or Apple on iPhone). Playing without signing in needs no account, and then we hold no data about you. Your De-Evolution account is shared with our other games that use the same sign-in, such as Candi\'s Swamp Hop.',
+      account: 'You only have an account if you signed in for the world high scores (with Google, or Apple on iPhone). Playing without signing in needs no account, and then we hold no name, email or account for you. Your De-Evolution account is shared with our other games that use the same sign-in, such as Candi\'s Swamp Hop.',
       steps: [
         'To take your name and scores off the board yourself: open <strong>Settings</strong> &gt; <strong>The Cozy Hall of Fame</strong> in Mergy and tap <strong>Delete my high-score data</strong> (tap twice to confirm). It is gone straight away.',
         `To delete your sign-in account too, email ${mail('Mergy: delete my account')} <strong>from the email address you signed in with</strong> (for Sign in with Apple’s “Hide My Email”, from the Apple ID that address forwards to), with the subject “Mergy: delete my account”. Say whether you want the whole account deleted (for every game that uses it) or only your Mergy information.`,
