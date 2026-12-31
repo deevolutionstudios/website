@@ -287,14 +287,14 @@ one plain sentence tells you what the day will bring.</p>
 <p>Every weather feature is free. There are no ads and no subscriptions, and that is a promise. If you would like to
 support us, there is one thing to buy, once: <strong>All characters, forever</strong>, which dresses the characters up
 for Halloween, Christmas and every holiday set we add later.</p>
-<p>Dumpling Weather is coming to iPhone and iPad.</p>`,
+<p>Dumpling Weather is free on the App Store for iPhone and iPad, and on Google Play for Android.</p>`,
     privacy: 'dumpling-privacy.html',
     faq: [
-      ['Where can I get Dumpling?', 'Dumpling is free on the App Store for iPhone, iPad and iPhone Duo.'],
+      ['Where can I get Dumpling?', 'Dumpling is free on the App Store for iPhone, iPad and iPhone Duo, and on Google Play for Android phones and tablets.'],
       ['Is it really free?', 'Yes. Every weather feature is free, with no ads and no subscriptions. The only thing to buy is the optional one-time “All characters, forever”, which is cosmetic.'],
       ['Do I need an account?', 'No. Dumpling has no accounts and never asks for your name or email address.'],
       ['Do I have to share my location?', 'No. You can type a city or postcode instead. If you do allow it, your location is only used to show your weather.'],
-      ['I bought the characters. How do I get them on a new iPhone?', 'Open the Store in Dumpling (the bag at the top) and tap <strong>Restore purchases</strong>, signed in with the same Apple Account.'],
+      ['I bought the characters. How do I get them on a new phone?', 'Open the Store in Dumpling (the bag at the top) and tap <strong>Restore purchases</strong>, signed in with the same Apple Account (iPhone, iPad) or Google account (Android). Purchases don’t move between iPhone and Android.'],
       ['Where does the weather come from?', 'Forecasts from Open-Meteo, warnings from Germany’s weather service (DWD) through Bright Sky, radar from LibreWXR and DWD, and the map from Esri. They are credited in Settings in the app.'],
     ],
   },
