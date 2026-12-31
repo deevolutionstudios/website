@@ -258,7 +258,7 @@ the rule flips.</p>
     ],
   },
   {
-    // Dumpling Weather: the studio's weather app, iPhone and iPad. Live on the App Store since Dec 2026 (version 1.0).
+    // Dumpling Weather: the studio's weather app, iPhone, iPad and Android. Live on the App Store since Dec 2026 (version 1.0) and on Google Play since Dec 31, 2026.
     // Policy: Skyline repo public/privacy.html. No accounts, so no delete page. In PROMO in tools/build.js.
     slug: 'dumpling',
     name: 'Dumpling Weather',
@@ -266,12 +266,12 @@ the rule flips.</p>
     type: 'Mobile app · Weather',
     tagline: 'Weather with character. A friendly forecast you can read at a glance.',
     promoTagline: 'Weather with character: a friendly little forecast, free, no ads.',
-    short: 'A weather app with a friendly face: plain words, rain radar, warnings and widgets. Free, no ads, no subscriptions. On iPhone, iPad and iPhone Duo.',
+    short: 'A weather app with a friendly face: plain words, rain radar, warnings and widgets. Free, no ads, no subscriptions. On iPhone, iPad, iPhone Duo and Android.',
     appStore: { id: '6848617368', live: true },
-    play: { live: false },
+    play: { id: 'com.deevolutionstudios.skyline', live: true },
     shots: ['01-meet', '02-plain-words', '03-radar', '04-night', '05-places', '06-holidays'],
     duo: { text: 'Dumpling is made for the iPhone Duo. Folded, you get a quick look on the outside screen. Open, the whole day sits on one big screen. Turn it sideways and the character stands on one side with the forecast on the other, and the rain radar gets room to move.', shots: ['duo-01-three-ways', 'duo-02-folded', 'duo-03-open', 'duo-04-sideways', 'duo-05-radar'] }, // iPhone Duo section on the game page (Dec 21)
-    info: [['Platforms', 'iPhone, iPad and iPhone Duo'], ['Category', 'Weather'], ['Price', 'Free, no ads, no subscriptions'], ['Extras', 'One optional one-time purchase: all character sets'], ['Account', 'None needed']],
+    info: [['Platforms', 'iPhone, iPad, iPhone Duo and Android'], ['Category', 'Weather'], ['Price', 'Free, no ads, no subscriptions'], ['Extras', 'One optional one-time purchase: all character sets'], ['Account', 'None needed']],
     about: `
 <p>Dumpling is weather with character. A friendly little sun, cloud or raindrop shows you what it is like outside, and
 one plain sentence tells you what the day will bring.</p>
